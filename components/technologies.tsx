@@ -36,53 +36,71 @@ interface TechnologiesProps {
 // Icons remain the same
 
 const techIcons: Record<string, { icon: React.ReactNode; category: string; color: string }> = {
-  // Frontend
-  "React": { icon: <Atom size={24} />, category: "Frontend", color: "text-cyan-400" },
-  "Next.js": { icon: <Globe size={24} />, category: "Frontend", color: "text-foreground" },
-  "TypeScript": { icon: <Terminal size={24} />, category: "Frontend", color: "text-blue-400" },
-  "JavaScript (ES6+)": { icon: <Code2 size={24} />, category: "Frontend", color: "text-yellow-500" },
-  "HTML5": { icon: <FileCode size={24} />, category: "Frontend", color: "text-orange-500" },
-  "CSS3": { icon: <Palette size={24} />, category: "Frontend", color: "text-blue-500" },
+  // Frontend Development
+  "React": { icon: <Atom size={24} />, category: "Frontend Development", color: "text-cyan-400" },
+  "React.js": { icon: <Atom size={24} />, category: "Frontend Development", color: "text-cyan-400" },
+  "Next.js": { icon: <Globe size={24} />, category: "Frontend Development", color: "text-foreground" },
+  "TypeScript": { icon: <Terminal size={24} />, category: "Frontend Development", color: "text-blue-400" },
+  "JavaScript ES6+": { icon: <Code2 size={24} />, category: "Frontend Development", color: "text-yellow-500" },
+  "JavaScript (ES6+)": { icon: <Code2 size={24} />, category: "Frontend Development", color: "text-yellow-500" },
+  "HTML5": { icon: <FileCode size={24} />, category: "Frontend Development", color: "text-orange-500" },
+  "CSS3": { icon: <Palette size={24} />, category: "Frontend Development", color: "text-blue-500" },
+  "Tailwind CSS": { icon: <Wind size={24} />, category: "Frontend Development", color: "text-cyan-300" },
+  "Material UI": { icon: <Layout size={24} />, category: "Frontend Development", color: "text-blue-500" },
+  "Redux": { icon: <Zap size={24} />, category: "Frontend Development", color: "text-purple-400" },
 
-  // Backend & API
-  "C# / ASP.NET Core": { icon: <Terminal size={24} />, category: "Backend & API", color: "text-purple-500" },
-  "Node.js": { icon: <Server size={24} />, category: "Backend & API", color: "text-green-500" },
-  "Express.js": { icon: <Zap size={24} />, category: "Backend & API", color: "text-gray-400" },
-  "REST API": { icon: <Globe size={24} />, category: "Backend & API", color: "text-blue-300" },
-  "GraphQL (notions)": { icon: <Globe size={24} />, category: "Backend & API", color: "text-pink-400" },
-  "GraphQL (basics)": { icon: <Globe size={24} />, category: "Backend & API", color: "text-pink-400" },
-  "Intégration d'API": { icon: <Zap size={24} />, category: "Backend & API", color: "text-amber-400" },
-  "API Integration": { icon: <Zap size={24} />, category: "Backend & API", color: "text-amber-400" },
+  // Data Fetching & State Management
+  "TanStack Query (React Query)": { icon: <Zap size={24} />, category: "Data Fetching & State Management", color: "text-rose-400" },
+  "TanStack Query": { icon: <Zap size={24} />, category: "Data Fetching & State Management", color: "text-rose-400" },
+  "Axios": { icon: <Globe size={24} />, category: "Data Fetching & State Management", color: "text-indigo-400" },
+  "REST API Integration": { icon: <Globe size={24} />, category: "Data Fetching & State Management", color: "text-blue-300" },
+  "Server State Management": { icon: <Server size={24} />, category: "Data Fetching & State Management", color: "text-cyan-400" },
+  "Client State Management": { icon: <Layout size={24} />, category: "Data Fetching & State Management", color: "text-teal-400" },
+  "API Caching": { icon: <Zap size={24} />, category: "Data Fetching & State Management", color: "text-amber-400" },
 
-  // Styles & UI
-  "Tailwind CSS": { icon: <Wind size={24} />, category: "Styles & UI", color: "text-cyan-300" },
-  "Responsive Web Design": { icon: <Layout size={24} />, category: "Styles & UI", color: "text-indigo-400" },
-  "Architecture orientée composants": { icon: <Layout size={24} />, category: "Styles & UI", color: "text-teal-400" },
-  "Component-Oriented Architecture": { icon: <Layout size={24} />, category: "Styles & UI", color: "text-teal-400" },
+  // UI/UX Development
+  "Responsive Design": { icon: <Layout size={24} />, category: "UI/UX Development", color: "text-indigo-400" },
+  "Reusable Components": { icon: <Layout size={24} />, category: "UI/UX Development", color: "text-teal-400" },
+  "Component Architecture": { icon: <Layout size={24} />, category: "UI/UX Development", color: "text-teal-400" },
+  "Design Systems": { icon: <Palette size={24} />, category: "UI/UX Development", color: "text-pink-400" },
+  "Accessibility": { icon: <Shield size={24} />, category: "UI/UX Development", color: "text-emerald-400" },
+  "UI Performance Optimization": { icon: <Rocket size={24} />, category: "UI/UX Development", color: "text-yellow-400" },
 
-  // Data Viz
-  "Chart.js": { icon: <Layout size={24} />, category: "Data Viz", color: "text-red-400" },
-  "Recharts": { icon: <Layout size={24} />, category: "Data Viz", color: "text-cyan-400" },
-  "D3.js (notions)": { icon: <Layout size={24} />, category: "Data Viz", color: "text-orange-400" },
-  "D3.js (basics)": { icon: <Layout size={24} />, category: "Data Viz", color: "text-orange-400" },
-  "Tableaux de bord interactifs": { icon: <Layout size={24} />, category: "Data Viz", color: "text-emerald-400" },
-  "Interactive Dashboards": { icon: <Layout size={24} />, category: "Data Viz", color: "text-emerald-400" },
+  // Validation & Testing
+  "Vitest": { icon: <Zap size={24} />, category: "Validation & Testing", color: "text-yellow-400" },
+  "Unit Testing": { icon: <Shield size={24} />, category: "Validation & Testing", color: "text-emerald-400" },
+  "Integration Testing": { icon: <Shield size={24} />, category: "Validation & Testing", color: "text-green-400" },
+  "Zod": { icon: <Shield size={24} />, category: "Validation & Testing", color: "text-blue-400" },
+  "ESLint": { icon: <FileCode size={24} />, category: "Validation & Testing", color: "text-purple-400" },
+  "Prettier": { icon: <Palette size={24} />, category: "Validation & Testing", color: "text-amber-300" },
+  "TypeScript Strict Mode": { icon: <Terminal size={24} />, category: "Validation & Testing", color: "text-blue-500" },
 
-  // Database & ORM
-  "PostgreSQL": { icon: <Database size={24} />, category: "Database & ORM", color: "text-blue-400" },
-  "MySQL": { icon: <Database size={24} />, category: "Database & ORM", color: "text-blue-300" },
-  "MongoDB": { icon: <Database size={24} />, category: "Database & ORM", color: "text-green-400" },
-  "Firebase": { icon: <Database size={24} />, category: "Database & ORM", color: "text-yellow-500" },
-  "Entity Framework Core": { icon: <Database size={24} />, category: "Database & ORM", color: "text-purple-400" },
+  // Authentication & Security
+  "JWT": { icon: <Shield size={24} />, category: "Authentication & Security", color: "text-pink-500" },
+  "Authentication Flows": { icon: <Shield size={24} />, category: "Authentication & Security", color: "text-purple-400" },
+  "Token Management": { icon: <Shield size={24} />, category: "Authentication & Security", color: "text-amber-400" },
+  "Protected Routes": { icon: <Shield size={24} />, category: "Authentication & Security", color: "text-cyan-400" },
+  "Middleware": { icon: <Cpu size={24} />, category: "Authentication & Security", color: "text-blue-400" },
+  "Role-Based Access Control (RBAC)": { icon: <Shield size={24} />, category: "Authentication & Security", color: "text-emerald-400" },
 
-  // Tools & DevOps
-  "Git": { icon: <GitBranch size={24} />, category: "Tools & DevOps", color: "text-orange-600" },
-  "GitHub": { icon: <Github size={24} />, category: "Tools & DevOps", color: "text-gray-300" },
-  "Docker (notions)": { icon: <Cpu size={24} />, category: "Tools & DevOps", color: "text-sky-500" },
-  "Docker (basics)": { icon: <Cpu size={24} />, category: "Tools & DevOps", color: "text-sky-500" },
-  "Vercel": { icon: <Triangle size={24} />, category: "Tools & DevOps", color: "text-foreground" },
-  "Netlify": { icon: <Triangle size={24} />, category: "Tools & DevOps", color: "text-cyan-400" },
-  "CI/CD (GitHub Actions)": { icon: <GitBranch size={24} />, category: "Tools & DevOps", color: "text-emerald-500" },
+  // Backend & Database (Secondary)
+  "Node.js": { icon: <Server size={24} />, category: "Backend & Database", color: "text-green-500" },
+  "Express.js": { icon: <Zap size={24} />, category: "Backend & Database", color: "text-gray-400" },
+  "Prisma ORM": { icon: <Database size={24} />, category: "Backend & Database", color: "text-teal-400" },
+  "PostgreSQL": { icon: <Database size={24} />, category: "Backend & Database", color: "text-blue-400" },
+  "MySQL": { icon: <Database size={24} />, category: "Backend & Database", color: "text-blue-300" },
+  "MongoDB": { icon: <Database size={24} />, category: "Backend & Database", color: "text-green-400" },
+
+  // DevOps & Development Tools
+  "Git": { icon: <GitBranch size={24} />, category: "DevOps & Tools", color: "text-orange-600" },
+  "GitHub": { icon: <Github size={24} />, category: "DevOps & Tools", color: "text-gray-300" },
+  "GitLab": { icon: <GitBranch size={24} />, category: "DevOps & Tools", color: "text-orange-500" },
+  "GitHub Actions": { icon: <GitBranch size={24} />, category: "DevOps & Tools", color: "text-emerald-500" },
+  "GitLab CI": { icon: <GitBranch size={24} />, category: "DevOps & Tools", color: "text-orange-400" },
+  "Docker": { icon: <Cpu size={24} />, category: "DevOps & Tools", color: "text-sky-500" },
+  "CI/CD": { icon: <GitBranch size={24} />, category: "DevOps & Tools", color: "text-teal-400" },
+  "Postman": { icon: <Globe size={24} />, category: "DevOps & Tools", color: "text-orange-400" },
+  "Vercel": { icon: <Triangle size={24} />, category: "DevOps & Tools", color: "text-foreground" },
 }
 
 const Technologies = ({ data, content }: TechnologiesProps) => {

@@ -4,7 +4,7 @@
 import { ImageResponse } from "next/og"
 
 export const runtime = "edge"
-export const alt = "Nabil Lambattan — Full-Stack Developer Portfolio"
+export const alt = "Nabil Lambattan — Frontend Developer Portfolio"
 export const size = { width: 1200, height: 630 }
 export const contentType = "image/png"
 
@@ -84,7 +84,7 @@ export default function OGImage() {
             }}
           />
           <span style={{ color: "#22d3ee", fontSize: 16, fontWeight: 600, letterSpacing: 1 }}>
-            Full-Stack Developer
+            Frontend Developer
           </span>
         </div>
 
@@ -116,12 +116,12 @@ export default function OGImage() {
             lineHeight: 1.5,
           }}
         >
-          React · Next.js · TypeScript · C# · ASP.NET Core
+          React · Next.js · TypeScript · TanStack Query · UI Development
         </div>
 
         {/* Tech pills */}
         <div style={{ display: "flex", gap: 12 }}>
-          {["React", "Next.js", "C#/.NET", "Node.js", "TypeScript"].map((tech) => (
+          {["React", "Next.js", "TypeScript", "TanStack Query", "Tailwind CSS"].map((tech) => (
             <div
               key={tech}
               style={{

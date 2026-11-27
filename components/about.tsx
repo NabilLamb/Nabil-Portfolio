@@ -76,6 +76,9 @@ const About = ({ data }: AboutProps) => {
     terminal: <Terminal size={20} />,
     globe: <Globe size={20} />,
     cpu: <Cpu size={20} />,
+    zap: <Zap size={20} />,
+    layout: <Sparkles size={20} />,
+    shield: <Cpu size={20} />,
   };
 
   return (
@@ -236,7 +239,7 @@ const About = ({ data }: AboutProps) => {
                   {data.journeyTitle}
                 </h3>
               </div>
-              <p className="text-lg text-muted-foreground leading-relaxed">
+              <p className="text-lg text-muted-foreground leading-relaxed whitespace-pre-line">
                 {data.description}
               </p>
             </div>

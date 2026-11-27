@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
 import { ArrowDown, Download, Mail } from "lucide-react";
 import { useBinaryCanvas } from "@/hooks/useBinaryCanvas";
 import { useTranslation } from "react-i18next";
@@ -23,6 +23,7 @@ interface HeroProps {
 import type { FC } from "react";
 
 const Hero: FC<HeroProps> = ({ data }) => {
+  const [isMuted, setIsMuted] = useState(true);
   const { t, i18n } = useTranslation();
   const cvFile =
     i18n.language === "fr" ? "/nabil_cv_fr.pdf" : "/nabil_cv_en.pdf";
@@ -31,6 +32,8 @@ const Hero: FC<HeroProps> = ({ data }) => {
       ? "Nabil_Lambattan_CV_FR.pdf"
       : "Nabil_Lambattan_CV_EN.pdf";
   const [isVisible, setIsVisible] = useState(false);
+  const videoRef = useRef<HTMLVideoElement>(null);
+
   const canvasRef = useBinaryCanvas({
     color: "0, 255, 255",
     fontSize: 14,
@@ -41,6 +44,55 @@ const Hero: FC<HeroProps> = ({ data }) => {
   useEffect(() => {
     setIsVisible(true);
   }, []);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    let cancelled = false;
+    const events = ["click", "keydown", "touchend"]; // real user gestures only
+
+    const removeListeners = () =>
+      events.forEach((evt) => window.removeEventListener(evt, unlockSound));
+
+    const unlockSound = (e: Event) => {
+      removeListeners();
+      // The sound button handles its own clicks
+      if ((e.target as Element).closest?.("[data-sound-toggle]")) return;
+
+      video.muted = false;
+      video.currentTime = 0; // restart so the visitor hears it from the beginning
+      video.play().catch(() => { });
+    };
+
+    const start = async () => {
+      video.muted = false;
+      try {
+        await video.play(); // try with sound
+      } catch {
+        if (cancelled) return;
+        events.forEach((evt) => window.addEventListener(evt, unlockSound));
+        video.muted = true;
+        await video.play().catch((err) => console.error("Video failed:", err));
+      }
+    };
+
+    start();
+
+    return () => {
+      cancelled = true;
+      removeListeners();
+    };
+  }, []);
+
+  const toggleSound = () => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    video.muted = !video.muted;
+    if (!video.muted) video.currentTime = 0;
+    video.play().catch(() => { });
+  };
 
   return (
     <section
@@ -70,11 +122,10 @@ const Hero: FC<HeroProps> = ({ data }) => {
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           {/* Left Content */}
           <div
-            className={`transition-all duration-700 ${
-              isVisible
-                ? "opacity-100 translate-y-0"
-                : "opacity-0 translate-y-8"
-            }`}
+            className={`transition-all duration-700 ${isVisible
+              ? "opacity-100 translate-y-0"
+              : "opacity-0 translate-y-8"
+              }`}
           >
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-neon-purple/10 border border-neon-purple/30 mb-6">
               <div className="w-2 h-2 rounded-full bg-neon-cyan animate-pulse"></div>
@@ -177,11 +228,10 @@ const Hero: FC<HeroProps> = ({ data }) => {
 
           {/* Right Visual - Profile Image */}
           <div
-            className={`transition-all duration-700 delay-300 ${
-              isVisible
-                ? "opacity-100 translate-x-0"
-                : "opacity-0 translate-x-8"
-            }`}
+            className={`transition-all duration-700 delay-300 ${isVisible
+              ? "opacity-100 translate-x-0"
+              : "opacity-0 translate-x-8"
+              }`}
           >
             <div className="relative w-full max-w-2xl mx-auto aspect-square">
               <div className="absolute inset-0 bg-gradient-to-br from-neon-purple/20 via-neon-blue/20 to-neon-cyan/20 rounded-[2.5rem] blur-xl"></div>
@@ -195,19 +245,27 @@ const Hero: FC<HeroProps> = ({ data }) => {
                 </div>
                 <div className="relative w-full h-full">
                   <video
+                    ref={videoRef}
                     src="/v-hero.mp4"
-                    autoPlay
-                    muted
                     playsInline
-                    loop
-                    disablePictureInPicture
-                    controlsList="nodownload noplaybackrate"
+                    preload="auto"
+                    onPlay={(e) => setIsMuted(e.currentTarget.muted)}
+                    onVolumeChange={(e) => setIsMuted(e.currentTarget.muted)}
+                    aria-label={`${data.name} — Frontend Developer specializing in React, Next.js & TypeScript`}
                     className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none"
-                    aria-label={`${data.name} — Full-Stack Developer specializing in React, Next.js and C# / ASP.NET Core`}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-background/20 via-transparent to-background/10"></div>
-                  <div className="absolute top-4 right-4 w-8 h-8 border-t-2 border-r-2 border-neon-cyan rounded-tr-lg"></div>
-                  <div className="absolute bottom-4 left-4 w-8 h-8 border-b-2 border-l-2 border-neon-purple rounded-bl-lg"></div>
+
+                  <button
+                    type="button"
+                    data-sound-toggle
+                    onClick={toggleSound}
+                    className="absolute top-4 left-4 z-10 px-3 py-1.5 rounded-full bg-background/80 border border-neon-cyan/40 text-xs font-mono text-neon-cyan"
+                  >
+                    {isMuted ? "🔇 Sound on" : "🔊 Mute"}
+                  </button>
+                  <div className="absolute inset-0 bg-gradient-to-t from-background/20 via-transparent to-background/10 pointer-events-none"></div>
+                  <div className="absolute top-4 right-4 w-8 h-8 border-t-2 border-r-2 border-neon-cyan rounded-tr-lg pointer-events-none"></div>
+                  <div className="absolute bottom-4 left-4 w-8 h-8 border-b-2 border-l-2 border-neon-purple rounded-bl-lg pointer-events-none"></div>
                 </div>
                 <div className="absolute -bottom-4 -right-4 bg-background/80 backdrop-blur-sm border border-neon-blue/30 rounded-lg p-3 shadow-xl dark:shadow-xl shadow-md">
                   <div className="flex items-center gap-2">

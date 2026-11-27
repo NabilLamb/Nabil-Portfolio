@@ -1,86 +1,104 @@
 {
   "hero": {
     "name": "Nabil Lambattan",
-    "title": "Full-Stack Developer specializing in React & C# / .NET",
-    "subtitle": "I design and build modern, scalable, and high-performance web applications from frontend to backend.",
+    "title": "Frontend Developer specializing in React, Next.js & TypeScript",
+    "subtitle": "I build modern, high-quality, responsive, and scalable web applications with a strong focus on performance, user experience, and clean code.",
     "ctaHire": "Hire Me",
-    "ctaCV": "Download Resume",
-    "cvLink": "./nabil_cv_en.pdf",
+    "ctaCV": "Download CV",
+    "cvLink": "/nabil_cv.pdf",
     "heroImageLink": "./v-hero.mp4",
-    "badgeText": "Full-Stack Developer",
+    "badgeText": "Frontend Developer",
     "techStack": [
       "React",
       "Next.js",
       "TypeScript",
-      "C#",
-      "ASP.NET Core",
+      "JavaScript",
+      "Tailwind CSS",
+      "TanStack Query",
+      "Redux",
       "Node.js"
     ],
     "stats": [
       {
-        "label": "Available for work",
+        "label": "Available for Opportunities",
         "icon": "status"
       },
       {
-        "label": "Fast & Scalable",
+        "label": "Frontend Development",
+        "icon": "bolt"
+      },
+      {
+        "label": "Performance & Scalability",
         "icon": "bolt"
       }
     ]
   },
   "about": {
-    "title": "Professional Profile",
-    "description": "Full-Stack Developer specializing in React and C# / ASP.NET Core, with a solid track record in designing modern and scalable web applications. My expertise spans both frontend and backend development, including REST API creation, Entity Framework Core, and SQL/NoSQL database management. Passionate about delivering high-performance, maintainable solutions that align with business goals. Bilingual in French and English, open to opportunities, and highly committed to code quality, documentation, and data privacy.",
+    "title": "About Me",
+    "description": "I'm a Frontend Developer from Morocco specializing in React, Next.js, and TypeScript. I have experience building professional web applications, ERP platforms, e-commerce solutions, and interactive dashboards through freelance projects and professional internships.\n\nI focus on writing clean, maintainable code and building reusable UI components, responsive interfaces, and scalable frontend architectures.\n\nI enjoy solving technical challenges, integrating REST APIs, managing application state and server-side data with TanStack Query, and continuously improving application performance and user experience.\n\nI'm passionate about learning new technologies, collaborating with development teams, and transforming business requirements into reliable digital products.",
     "avatar": "./about.jpg",
     "sectionTitle": "About Me",
-    "sectionSubtitle": "Get to know the developer behind the code",
+    "sectionSubtitle": "Passionate about building modern web experiences.",
     "journeyTitle": "My Journey",
     "techStackTitle": "Tech Stack",
     "ctaTitle": "Let's Build Something Amazing",
     "ctaDescription": "Ready to bring your ideas to life with modern technology",
     "techList": [
       {
-        "name": "React / Next.js",
+        "name": "React.js / Next.js",
         "icon": "code"
       },
       {
-        "name": "C# / ASP.NET Core",
+        "name": "TypeScript / JavaScript",
         "icon": "terminal"
       },
       {
-        "name": "Entity Framework",
-        "icon": "database"
+        "name": "TanStack Query",
+        "icon": "zap"
       },
       {
-        "name": "PostgreSQL / MySQL",
-        "icon": "database"
+        "name": "Redux",
+        "icon": "cpu"
+      },
+      {
+        "name": "Tailwind CSS / Material UI",
+        "icon": "globe"
+      },
+      {
+        "name": "HTML5 / CSS3",
+        "icon": "layout"
+      },
+      {
+        "name": "REST API Integration / Axios",
+        "icon": "server"
       },
       {
         "name": "Node.js / Express.js",
         "icon": "server"
       },
       {
-        "name": "TypeScript",
-        "icon": "terminal"
+        "name": "Prisma / PostgreSQL",
+        "icon": "database"
       },
       {
-        "name": "Tailwind CSS",
-        "icon": "globe"
+        "name": "Git / GitHub / Docker",
+        "icon": "shield"
       }
     ],
     "stats": [
       {
-        "label": "Years Coding",
+        "label": "Years of Development Experience",
         "value": 2,
         "suffix": "+"
       },
       {
-        "label": "Projects Built",
+        "label": "Professional and Personal Projects",
         "value": 6,
         "suffix": "+"
       },
       {
-        "label": "Technologies",
-        "value": 30,
+        "label": "Technologies & Tools",
+        "value": 15,
         "suffix": "+"
       }
     ]
@@ -90,7 +108,7 @@
     "sectionSubtitle": "A timeline of my professional growth in the tech industry",
     "stats": [
       {
-        "label": "Years Coding",
+        "label": "Years of Experience",
         "value": "2+",
         "icon": "clock"
       },
@@ -100,8 +118,8 @@
         "icon": "code2"
       },
       {
-        "label": "Technologies",
-        "value": "30+",
+        "label": "Technologies & Tools",
+        "value": "15+",
         "icon": "cpu"
       },
       {
@@ -111,68 +129,180 @@
       }
     ],
     "ctaTitle": "Let's Build Something Exceptional Together",
-    "ctaDescription": "I'm currently available for full-stack development projects and new opportunities.",
+    "ctaDescription": "I'm currently available for frontend development projects and new opportunities.",
     "ctaButtonPrimary": "Hire Me / Contact",
-    "ctaButtonSecondary": "View Projects"
+    "ctaButtonSecondary": "View Projects",
+    "list": [
+      {
+        "role": "Full-Stack Developer – Freelance",
+        "company": "Best Créance",
+        "location": "Casablanca, Morocco",
+        "date": "Jun 2026 – Nov 2026",
+        "description": "• Designed and developed an ERP web application to digitize debt collection operations and replace manual Excel-based workflows.\n• Built business interfaces for customer management, debt files, agent assignments, collection activities, payment promises, and negotiations.\n• Developed payment tracking interfaces, partial payment management, automatic balance calculations, and commission calculations for collection agents.\n• Implemented secure authentication flows using JWT and role-based access control.\n• Designed data-driven interfaces using Next.js, React, TypeScript, PostgreSQL, and Prisma.\n• Implemented PDF receipt generation and digital document archiving.\n• Used Docker for application containerization.",
+        "technologies": [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "API Integration",
+          "Prisma",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      {
+        "role": "Frontend Developer – Freelance",
+        "company": "Bisha Charm",
+        "location": "Casablanca, Morocco",
+        "date": "Oct 2025 – May 2026",
+        "description": "• Designed and developed a modern, responsive, and modular ERP frontend using React, Next.js, and TypeScript.\n• Built interactive dashboards and business management interfaces.\n• Developed modules for professional customers, orders, quotations, sales, brands, product catalogs, suppliers, and inventory management.\n• Integrated REST APIs and implemented server-state management with TanStack Query.\n• Implemented form validation using Zod.\n• Developed reusable UI components and contributed to a shared component library.\n• Applied code quality practices using ESLint and Prettier.\n• Worked with Vitest for unit and integration testing.",
+        "technologies": [
+          "React",
+          "Next.js",
+          "TypeScript",
+          "TanStack Query",
+          "Zod",
+          "Vitest",
+          "Tailwind CSS"
+        ]
+      },
+      {
+        "role": "Full-Stack Developer – Freelance",
+        "company": "Boucherie d'Or",
+        "location": "Oujda, Morocco",
+        "date": "Mar 2025 – Jun 2025",
+        "description": "• Designed and developed a complete e-commerce platform using Next.js, React, and TypeScript.\n• Built product catalog, shopping cart, ordering, and order tracking interfaces.\n• Developed an administrative dashboard for products, categories, orders, and promotional offers.\n• Integrated secure authentication and role-based access control using Clerk.\n• Integrated MongoDB Atlas and Cloudinary for data and image management.\n• Implemented multilingual support (French / English).\n• Developed PDF invoice generation and sales dashboards.\n• Integrated background tasks and automated emails using Inngest and Nodemailer.\n• Optimized frontend performance using Next.js Server Components.\n• Deployed the application on Vercel.",
+        "technologies": [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "Clerk",
+          "MongoDB Atlas",
+          "Vercel"
+        ]
+      },
+      {
+        "role": "Frontend Developer Intern – Final Year Project (PFE)",
+        "company": "FCPO Digital Agency",
+        "location": "Oujda, Morocco / Remote",
+        "date": "Mar 2024 – Sep 2024",
+        "description": "• Developed an e-commerce administration dashboard using React.js, Redux, Material UI, Tailwind CSS, and Axios.\n• Built reusable and responsive UI components.\n• Developed CRUD functionality for products, categories, subcategories, and orders.\n• Integrated REST APIs and implemented form validation.\n• Built interactive KPI dashboards and data visualization components.\n• Implemented multilingual support using i18next.\n• Participated in Agile Scrum ceremonies, code reviews, and testing activities.",
+        "technologies": [
+          "React.js",
+          "Redux",
+          "Material UI",
+          "Tailwind CSS",
+          "Axios",
+          "i18next"
+        ]
+      },
+      {
+        "role": "Customer Service & Insurance Operations Intern",
+        "company": "MCMA / MAMDA Assurance",
+        "location": "Oujda, Morocco",
+        "date": "Oct 2024 – Feb 2025",
+        "description": "• Assisted customers with insurance products and policy-related operations.\n• Participated in contract management, renewals, and customer support.\n• Supported employees with digital tools and technical troubleshooting.\n• Explored AI tools to improve everyday administrative workflows.",
+        "technologies": [
+          "Customer Support",
+          "Contract Management",
+          "Digital Tools",
+          "Workflow Optimization"
+        ]
+      },
+      {
+        "role": "Frontend Developer Intern",
+        "company": "Regional Council of Oriental",
+        "location": "Oujda, Morocco",
+        "date": "Jun 2022 – Sep 2022",
+        "description": "• Contributed to the digitalization of public services through a web application for managing association and cooperative records.\n• Developed responsive user interfaces using React.js.\n• Integrated REST APIs for retrieving, creating, and updating application data.\n• Built dynamic forms with data validation.\n• Implemented user role and permission management interfaces.\n• Developed dashboards for monitoring and tracking administrative records.\n• Collaborated with backend developers on API integration and testing.",
+        "technologies": [
+          "React.js",
+          "JavaScript",
+          "REST API Integration",
+          "Responsive Design",
+          "Forms Validation"
+        ]
+      }
+    ]
   },
   "technologies": {
     "list": [
-      "React",
+      "React.js",
       "Next.js",
       "TypeScript",
-      "JavaScript (ES6+)",
+      "JavaScript ES6+",
       "HTML5",
       "CSS3",
-      "C# / ASP.NET Core",
+      "Tailwind CSS",
+      "Material UI",
+      "Redux",
+      "TanStack Query (React Query)",
+      "Axios",
+      "REST API Integration",
+      "Server State Management",
+      "Client State Management",
+      "API Caching",
+      "Responsive Design",
+      "Reusable Components",
+      "Component Architecture",
+      "Design Systems",
+      "Accessibility",
+      "UI Performance Optimization",
+      "Vitest",
+      "Unit Testing",
+      "Integration Testing",
+      "Zod",
+      "ESLint",
+      "Prettier",
+      "TypeScript Strict Mode",
+      "JWT",
+      "Authentication Flows",
+      "Token Management",
+      "Protected Routes",
+      "Middleware",
+      "Role-Based Access Control (RBAC)",
       "Node.js",
       "Express.js",
-      "REST API",
-      "GraphQL (basics)",
-      "API Integration",
-      "Tailwind CSS",
-      "Responsive Web Design",
-      "Component-Oriented Architecture",
-      "Chart.js",
-      "Recharts",
-      "D3.js (basics)",
-      "Interactive Dashboards",
+      "Prisma ORM",
       "PostgreSQL",
       "MySQL",
       "MongoDB",
-      "Firebase",
-      "Entity Framework Core",
       "Git",
       "GitHub",
-      "Docker (basics)",
-      "Vercel",
-      "Netlify",
-      "CI/CD (GitHub Actions)"
+      "GitLab",
+      "GitHub Actions",
+      "GitLab CI",
+      "Docker",
+      "CI/CD",
+      "Postman",
+      "Vercel"
     ],
-    "sectionTitle": "Technologies & Tools",
-    "sectionSubtitle": "Technologies I use to build modern web applications",
+    "sectionTitle": "Technologies & Skills",
+    "sectionSubtitle": "Specialized in frontend development with React, Next.js, and TypeScript",
     "stats": [
       {
-        "label": "Frontend & Styling",
-        "value": 10,
+        "label": "Frontend & UI Architecture",
+        "value": 18,
         "icon": "layout"
       },
       {
-        "label": "Backend & Database",
-        "value": 8,
-        "icon": "database"
-      },
-      {
-        "label": "DevOps & Tools",
-        "value": 6,
+        "label": "State & Testing Tools",
+        "value": 14,
         "icon": "shield"
       },
       {
-        "label": "Years Learning",
+        "label": "Secondary Backend & DB",
+        "value": 6,
+        "icon": "database"
+      },
+      {
+        "label": "Years of Experience",
         "value": "2+",
         "icon": "rocket"
       }
     ],
-    "learningText": "Currently: ASP.NET Core & cloud deployment optimization"
+    "learningText": "Currently: Next.js App Router, TanStack Query advanced caching & performance"
   },
   "projects": {
     "sectionTitle": "Featured Projects",
@@ -285,7 +415,7 @@
     {
       "name": "Karim Lemziani",
       "role": "Client",
-      "message": "Professional work, meets deadlines, and high‑quality code. Highly recommended for any full‑stack development project.",
+      "message": "Professional work, meets deadlines, and high-quality code. Highly recommended for any frontend and web development project.",
       "rating": 5
     },
     {
@@ -363,7 +493,7 @@
   },
   "navbar": {
     "brandName": "Nabil",
-    "brandRole": "Full-Stack Developer",
+    "brandRole": "Frontend Developer",
     "links": [
       {
         "id": "hero",
@@ -404,8 +534,8 @@
   },
   "footer": {
     "brandName": "Nabil",
-    "brandRole": "Full-Stack Developer",
-    "description": "Building modern web experiences with React, C#, and ASP.NET Core.",
+    "brandRole": "Frontend Developer",
+    "description": "Building modern, responsive, and high-performance frontend applications with React and Next.js.",
     "quickLinks": [
       {
         "label": "Home",
@@ -447,11 +577,11 @@
       "React",
       "Next.js",
       "TypeScript",
-      "C#",
-      "ASP.NET Core",
+      "Tailwind CSS",
+      "TanStack Query",
       "Node.js"
     ],
-    "learningText": "Currently learning: ASP.NET Core & cloud deployment optimization",
+    "learningText": "Currently learning: advanced frontend architecture and state synchronization",
     "builtWithTechs": [
       "React",
       "Next.js",

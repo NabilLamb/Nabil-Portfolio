@@ -1,107 +1,125 @@
 {
   "hero": {
     "name": "Nabil Lambattan",
-    "title": "Développeur Full-Stack spécialisé en React & C# / .NET",
-    "subtitle": "Je conçois et développe des applications web modernes, performantes et évolutives, du frontend au backend.",
+    "title": "Développeur Frontend spécialisé en React, Next.js & TypeScript",
+    "subtitle": "Je conçois et développe des applications web modernes, réactives et évolutives, avec un accent fort sur la performance, l'expérience utilisateur et un code propre.",
     "ctaHire": "Recrutez-moi",
     "ctaCV": "Télécharger le CV",
-    "cvLink": "./nabil_cv_fr.pdf",
+    "cvLink": "/nabil_cv.pdf",
     "heroImageLink": "./v-hero.mp4",
-    "badgeText": "Développeur Full-Stack",
+    "badgeText": "Développeur Frontend",
     "techStack": [
       "React",
       "Next.js",
       "TypeScript",
-      "C#",
-      "ASP.NET Core",
+      "JavaScript",
+      "Tailwind CSS",
+      "TanStack Query",
+      "Redux",
       "Node.js"
     ],
     "stats": [
       {
-        "label": "Disponible pour travailler",
+        "label": "Disponible pour opportunités",
         "icon": "status"
       },
       {
-        "label": "Rapide & Évolutif",
+        "label": "Développement Frontend",
+        "icon": "bolt"
+      },
+      {
+        "label": "Performance & Évolutivité",
         "icon": "bolt"
       }
     ]
   },
   "about": {
-    "title": "Profil Professionnel",
-    "description": "Développeur Full-Stack spécialisé dans React et C# / ASP.NET Core, avec une solide expérience dans la conception d’applications web modernes et évolutives. Mon parcours couvre à la fois le développement frontend et backend, incluant la création d’API REST, l’utilisation d’Entity Framework Core et la gestion de bases de données SQL et NoSQL. Je suis passionné par la livraison de solutions performantes, maintenables et alignées sur les besoins métier. Bilingue (français et anglais), je suis disponible sur Casablanca ou Oujda et attaché à la qualité du code, à la documentation et à la confidentialité des données.",
+    "title": "À propos de moi",
+    "description": "Je suis un Développeur Frontend basé au Maroc, spécialisé en React, Next.js et TypeScript. J'ai de l'expérience dans la conception et le développement d'applications web professionnelles, de plateformes ERP, de solutions e-commerce et de tableaux de bord interactifs à travers des projets freelance et des stages professionnels.\n\nJe mets l'accent sur l'écriture d'un code propre et maintenable, la création de composants d'interface réutilisables, d'interfaces responsives et d'architectures frontend évolutives.\n\nJ'aime relever des défis techniques, intégrer des API REST, gérer l'état applicatif et les données serveur avec TanStack Query, et optimiser continuellement les performances et l'expérience utilisateur.\n\nPassionné par l'apprentissage de nouvelles technologies, j'apprécie collaborer avec les équipes de développement pour transformer les exigences métier en produits numériques fiables.",
     "avatar": "./about.jpg",
     "sectionTitle": "À propos de moi",
-    "sectionSubtitle": "Découvrez le développeur derrière le code",
+    "sectionSubtitle": "Passionné par la création d'expériences web modernes.",
     "journeyTitle": "Mon Parcours",
     "techStackTitle": "Compétences Techniques",
     "ctaTitle": "Construisons Quelque Chose d'Incroyable",
     "ctaDescription": "Prêt à donner vie à vos idées grâce aux technologies modernes",
     "techList": [
       {
-        "name": "React / Next.js",
+        "name": "React.js / Next.js",
         "icon": "code"
       },
       {
-        "name": "C# / ASP.NET Core",
+        "name": "TypeScript / JavaScript",
         "icon": "terminal"
       },
       {
-        "name": "Entity Framework",
-        "icon": "database"
+        "name": "TanStack Query",
+        "icon": "zap"
       },
       {
-        "name": "PostgreSQL / MySQL",
-        "icon": "database"
+        "name": "Redux",
+        "icon": "cpu"
+      },
+      {
+        "name": "Tailwind CSS / Material UI",
+        "icon": "globe"
+      },
+      {
+        "name": "HTML5 / CSS3",
+        "icon": "layout"
+      },
+      {
+        "name": "REST API Integration / Axios",
+        "icon": "server"
       },
       {
         "name": "Node.js / Express.js",
         "icon": "server"
       },
       {
-        "name": "TypeScript",
-        "icon": "terminal"
+        "name": "Prisma / PostgreSQL",
+        "icon": "database"
       },
       {
-        "name": "Tailwind CSS",
-        "icon": "globe"
+        "name": "Git / GitHub / Docker",
+        "icon": "shield"
       }
     ],
     "stats": [
       {
-        "label": "Années de Code",
+        "label": "Années d'expérience en développement",
         "value": 2,
         "suffix": "+"
       },
       {
-        "label": "Projets Réalisés",
+        "label": "Projets professionnels et personnels",
         "value": 6,
         "suffix": "+"
       },
       {
-        "label": "Technologies",
-        "value": 30,
+        "label": "Technologies et outils",
+        "value": 15,
         "suffix": "+"
       }
     ]
   },
   "experiences": {
     "sectionTitle": "Expérience Professionnelle",
-    "sectionSubtitle": "Une chronologie de mon évolution professionnelle dans le secteur de la technologie",
+    "sectionSubtitle": "Une chronologie de mon évolution professionnelle dans le secteur tech",
     "stats": [
       {
-        "label": "Années de Code",
+        "label": "Années d'expérience",
         "value": "2+",
         "icon": "clock"
       },
       {
-        "label": "Projets Réalisés",
+        "label": "Projets réalisés",
         "value": "6+",
         "icon": "code2"
       },
       {
-        "label": "Technologies",
-        "value": "30+",
+        "label": "Technologies & Outils",
+        "value": "15+",
         "icon": "cpu"
       },
       {
@@ -111,68 +129,180 @@
       }
     ],
     "ctaTitle": "Créons ensemble quelque chose d'exceptionnel",
-    "ctaDescription": "Je suis actuellement disponible pour des projets de développement full-stack et de nouvelles opportunités.",
+    "ctaDescription": "Je suis actuellement disponible pour des projets frontend et de nouvelles opportunités.",
     "ctaButtonPrimary": "Me recruter / Contact",
-    "ctaButtonSecondary": "Voir les Projets"
+    "ctaButtonSecondary": "Voir les Projets",
+    "list": [
+      {
+        "role": "Développeur Full-Stack – Freelance",
+        "company": "Best Créance",
+        "location": "Casablanca, Maroc",
+        "date": "Juin 2026 – Nov 2026",
+        "description": "• Conception et développement d’une application web ERP pour digitaliser les opérations de recouvrement de créances et remplacer les processus Excel manuels.\n• Création des interfaces métier pour la gestion des clients, dossiers de créances, affectations d’agents, actions de recouvrement, promesses de paiement et négociations.\n• Développement des interfaces de suivi des encaissements, gestion des paiements partiels, calcul automatique des soldes et des commissions des agents.\n• Implémentation d’une authentification sécurisée via JWT et contrôle d’accès basé sur les rôles (RBAC).\n• Conception d’interfaces orientées données avec Next.js, React, TypeScript, PostgreSQL et Prisma.\n• Implémentation de la génération de reçus PDF et de l’archivage numérique des documents.\n• Utilisation de Docker pour la conteneurisation de l’application.",
+        "technologies": [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "API Integration",
+          "Prisma",
+          "PostgreSQL",
+          "Docker"
+        ]
+      },
+      {
+        "role": "Développeur Frontend – Freelance",
+        "company": "Bisha Charm",
+        "location": "Casablanca, Maroc",
+        "date": "Oct 2025 – Mai 2026",
+        "description": "• Conception et développement d’un frontend ERP moderne, responsive et modulaire avec React, Next.js et TypeScript.\n• Création de tableaux de bord interactifs et d’interfaces de gestion d’entreprise.\n• Développement des modules clients professionnels, commandes, devis, ventes, marques, catalogues produits, fournisseurs et gestion des stocks.\n• Intégration d’API REST et gestion de l’état serveur avec TanStack Query.\n• Validation des formulaires avec Zod.\n• Développement de composants UI réutilisables et contribution à une bibliothèque de composants partagée.\n• Application des bonnes pratiques de qualité de code avec ESLint et Prettier.\n• Tests unitaires et d’intégration avec Vitest.",
+        "technologies": [
+          "React",
+          "Next.js",
+          "TypeScript",
+          "TanStack Query",
+          "Zod",
+          "Vitest",
+          "Tailwind CSS"
+        ]
+      },
+      {
+        "role": "Développeur Full-Stack – Freelance",
+        "company": "Boucherie d'Or",
+        "location": "Oujda, Maroc",
+        "date": "Mar 2025 – Juin 2025",
+        "description": "• Conception et développement complet d’une plateforme e-commerce avec Next.js, React et TypeScript.\n• Création des interfaces de catalogue produits, panier d’achat, commande et suivi des commandes.\n• Développement d’un tableau de bord administratif pour les produits, catégories, commandes et offres promotionnelles.\n• Intégration d’une authentification sécurisée et gestion des rôles avec Clerk.\n• Intégration de MongoDB Atlas et Cloudinary pour les données et la gestion des médias.\n• Implémentation du support multilingue (français / anglais).\n• Génération de factures PDF et tableaux de bord des ventes.\n• Automatisation des tâches de fond et envoi d’e-mails avec Inngest et Nodemailer.\n• Optimisation des performances frontend avec Next.js Server Components.\n• Déploiement de l’application sur Vercel.",
+        "technologies": [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "Clerk",
+          "MongoDB Atlas",
+          "Vercel"
+        ]
+      },
+      {
+        "role": "Stagiaire Développeur Frontend – Projet de Fin d’Études (PFE)",
+        "company": "FCPO Digital Agency",
+        "location": "Oujda, Maroc / Distanciel",
+        "date": "Mar 2024 – Sep 2024",
+        "description": "• Développement d’un tableau de bord d’administration e-commerce avec React.js, Redux, Material UI, Tailwind CSS et Axios.\n• Création de composants d’interface réutilisables et responsives.\n• Développement des fonctionnalités CRUD pour les produits, catégories, sous-catégories et commandes.\n• Intégration d’API REST et validation des formulaires.\n• Conception de tableaux de bord KPI interactifs et visualisation de données.\n• Implémentation du support multilingue avec i18next.\n• Participation aux cérémonies Agile Scrum, revues de code et tests.",
+        "technologies": [
+          "React.js",
+          "Redux",
+          "Material UI",
+          "Tailwind CSS",
+          "Axios",
+          "i18next"
+        ]
+      },
+      {
+        "role": "Stagiaire Service Client & Opérations d’Assurance",
+        "company": "MCMA / MAMDA Assurance",
+        "location": "Oujda, Maroc",
+        "date": "Oct 2024 – Fév 2025",
+        "description": "• Assistance des clients sur les produits d’assurance et opérations contractuelles.\n• Participation à la gestion des contrats, renouvellements et support client.\n• Accompagnement des collaborateurs sur les outils digitaux et dépannage technique.\n• Exploration d’outils IA pour optimiser les processus administratifs du quotidien.",
+        "technologies": [
+          "Support Client",
+          "Gestion de Contrats",
+          "Outils Digitaux",
+          "Optimisation de Processus"
+        ]
+      },
+      {
+        "role": "Stagiaire Développeur Frontend",
+        "company": "Conseil Régional de l’Oriental",
+        "location": "Oujda, Maroc",
+        "date": "Juin 2022 – Sep 2022",
+        "description": "• Contribution à la digitalisation des services publics via une application web de gestion des dossiers d’associations et de coopératives.\n• Développement d’interfaces utilisateur responsives avec React.js.\n• Intégration d’API REST pour la consultation, création et mise à jour des données.\n• Conception de formulaires dynamiques avec validation de saisie.\n• Implémentation d’interfaces de gestion des rôles et autorisations utilisateurs.\n• Tableaux de bord de suivi et monitoring des dossiers administratifs.\n• Collaboration avec les développeurs backend pour l’intégration et les tests d’API.",
+        "technologies": [
+          "React.js",
+          "JavaScript",
+          "Intégration d’API",
+          "Design Responsive",
+          "Validation Formulaires"
+        ]
+      }
+    ]
   },
   "technologies": {
     "list": [
-      "React",
+      "React.js",
       "Next.js",
       "TypeScript",
-      "JavaScript (ES6+)",
+      "JavaScript ES6+",
       "HTML5",
       "CSS3",
-      "C# / ASP.NET Core",
+      "Tailwind CSS",
+      "Material UI",
+      "Redux",
+      "TanStack Query (React Query)",
+      "Axios",
+      "REST API Integration",
+      "Server State Management",
+      "Client State Management",
+      "API Caching",
+      "Responsive Design",
+      "Reusable Components",
+      "Component Architecture",
+      "Design Systems",
+      "Accessibility",
+      "UI Performance Optimization",
+      "Vitest",
+      "Unit Testing",
+      "Integration Testing",
+      "Zod",
+      "ESLint",
+      "Prettier",
+      "TypeScript Strict Mode",
+      "JWT",
+      "Authentication Flows",
+      "Token Management",
+      "Protected Routes",
+      "Middleware",
+      "Role-Based Access Control (RBAC)",
       "Node.js",
       "Express.js",
-      "REST API",
-      "GraphQL (notions)",
-      "Intégration d'API",
-      "Tailwind CSS",
-      "Responsive Web Design",
-      "Architecture orientée composants",
-      "Chart.js",
-      "Recharts",
-      "D3.js (notions)",
-      "Tableaux de bord interactifs",
+      "Prisma ORM",
       "PostgreSQL",
       "MySQL",
       "MongoDB",
-      "Firebase",
-      "Entity Framework Core",
       "Git",
       "GitHub",
-      "Docker (notions)",
-      "Vercel",
-      "Netlify",
-      "CI/CD (GitHub Actions)"
+      "GitLab",
+      "GitHub Actions",
+      "GitLab CI",
+      "Docker",
+      "CI/CD",
+      "Postman",
+      "Vercel"
     ],
-    "sectionTitle": "Technologies & Outils",
-    "sectionSubtitle": "Les technologies que j'utilise pour concevoir des applications web modernes",
+    "sectionTitle": "Technologies & Compétences",
+    "sectionSubtitle": "Spécialisé en développement frontend moderne avec React, Next.js et TypeScript",
     "stats": [
       {
-        "label": "Frontend & Design",
-        "value": 10,
+        "label": "Frontend & Architecture UI",
+        "value": 18,
         "icon": "layout"
       },
       {
-        "label": "Backend & Base de données",
-        "value": 8,
-        "icon": "database"
-      },
-      {
-        "label": "DevOps & Outils",
-        "value": 6,
+        "label": "État & Outils de Test",
+        "value": 14,
         "icon": "shield"
       },
       {
-        "label": "Années d'Apprentissage",
+        "label": "Backend secondaire & BD",
+        "value": 6,
+        "icon": "database"
+      },
+      {
+        "label": "Années d'expérience",
         "value": "2+",
         "icon": "rocket"
       }
     ],
-    "learningText": "Actuellement : ASP.NET Core & optimisation des déploiements cloud"
+    "learningText": "Actuellement : Next.js App Router, mise en cache TanStack Query & performance"
   },
   "projects": {
     "sectionTitle": "Projets Vedettes",
@@ -285,7 +415,7 @@
     {
       "name": "Karim Lemziani",
       "role": "Client",
-      "message": "Travail professionnel, respect des délais et code de haute qualité. Hautement recommandé pour tout projet de développement full-stack.",
+      "message": "Travail professionnel, respect des délais et code de haute qualité. Hautement recommandé pour tout projet de développement frontend et web.",
       "rating": 5
     },
     {
@@ -363,7 +493,7 @@
   },
   "navbar": {
     "brandName": "Nabil",
-    "brandRole": "Développeur Full-Stack",
+    "brandRole": "Développeur Frontend",
     "links": [
       {
         "id": "hero",
@@ -404,8 +534,8 @@
   },
   "footer": {
     "brandName": "Nabil",
-    "brandRole": "Développeur Full-Stack",
-    "description": "Création d'expériences web modernes avec React, C# et ASP.NET Core.",
+    "brandRole": "Développeur Frontend",
+    "description": "Création d’applications frontend modernes, performantes et évolutives avec React et Next.js.",
     "quickLinks": [
       {
         "label": "Accueil",
@@ -447,11 +577,11 @@
       "React",
       "Next.js",
       "TypeScript",
-      "C#",
-      "ASP.NET Core",
+      "Tailwind CSS",
+      "TanStack Query",
       "Node.js"
     ],
-    "learningText": "Actuellement en cours d'apprentissage : ASP.NET Core & optimisation des déploiements cloud",
+    "learningText": "Actuellement en cours : architecture frontend avancée et synchronisation d’état",
     "builtWithTechs": [
       "React",
       "Next.js",

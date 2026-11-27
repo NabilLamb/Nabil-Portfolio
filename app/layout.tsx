@@ -42,34 +42,31 @@ export const metadata: Metadata = {
 
   // Title with template so every page shows "Page | Nabil Lambattan"
   title: {
-    default: "Nabil Lambattan — Full-Stack Developer | React · Next.js · C# · .NET",
+    default: "Nabil Lambattan | Frontend Developer – React, Next.js & TypeScript",
     template: "%s | Nabil Lambattan",
   },
 
   description:
-    "Full-Stack Developer from Morocco specializing in React, Next.js, TypeScript, C# and ASP.NET Core. Building modern, scalable, and high-performance web applications. Open to new opportunities.",
+    "Frontend Developer specializing in React, Next.js, TypeScript, and TanStack Query. Building modern, responsive, and scalable web applications.",
 
   keywords: [
     "Nabil Lambattan",
-    "Full-Stack Developer",
+    "Frontend Developer",
     "React Developer",
     "Next.js Developer",
     "TypeScript Developer",
-    "C# Developer",
-    ".NET Developer",
-    "ASP.NET Core",
-    "Full Stack Engineer",
-    "Frontend Developer",
-    "Backend Developer",
+    "TanStack Query",
+    "React Query",
+    "UI Developer",
     "Web Developer Morocco",
     "Portfolio",
     "React portfolio",
-    "Node.js",
-    "Entity Framework",
-    "REST API",
-    "SQL developer",
+    "Tailwind CSS",
+    "Redux",
     "JavaScript developer",
     "Oujda developer",
+    "Casablanca developer",
+    "Frontend Engineer",
   ],
 
   authors: [{ name: "Nabil Lambattan", url: BASE_URL }],
@@ -106,16 +103,16 @@ export const metadata: Metadata = {
     locale: "en_US",
     alternateLocale: "fr_FR",
     url: BASE_URL,
-    siteName: "Nabil Lambattan — Full-Stack Developer",
-    title: "Nabil Lambattan — Full-Stack Developer | React · Next.js · C# · .NET",
+    siteName: "Nabil Lambattan — Frontend Developer",
+    title: "Nabil Lambattan | Frontend Developer – React, Next.js & TypeScript",
     description:
-      "Full-Stack Developer specializing in React, Next.js, TypeScript, C# and ASP.NET Core. Building modern, scalable web applications from frontend to backend.",
+      "Frontend Developer specializing in React, Next.js, TypeScript, and TanStack Query. Building modern, responsive, and scalable web applications.",
     images: [
       {
         url: "/opengraph-image",   // resolved via the opengraph-image.tsx route
         width: 1200,
         height: 630,
-        alt: "Nabil Lambattan — Full-Stack Developer Portfolio",
+        alt: "Nabil Lambattan — Frontend Developer Portfolio",
         type: "image/png",
       },
     ],
@@ -124,9 +121,9 @@ export const metadata: Metadata = {
   // Twitter / X Card
   twitter: {
     card: "summary_large_image",
-    title: "Nabil Lambattan — Full-Stack Developer",
+    title: "Nabil Lambattan | Frontend Developer – React, Next.js & TypeScript",
     description:
-      "React · Next.js · TypeScript · C# · ASP.NET Core · Building modern, scalable web apps.",
+      "Frontend Developer specializing in React, Next.js, TypeScript, and TanStack Query. Building modern, responsive, and scalable web applications.",
     images: ["/opengraph-image"],
     creator: "@NabilLambattan",  // update if you have a Twitter/X handle
   },
