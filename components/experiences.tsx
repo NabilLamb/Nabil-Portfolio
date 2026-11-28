@@ -192,37 +192,135 @@ const Experiences = ({ experiences, content }: ExperiencesProps) => {
         </div>
 
         {/* Mobile Layout */}
-        <div className="lg:hidden space-y-8">
-          <div className="relative pl-8">
-            <div className="absolute left-4 top-0 bottom-0 w-1 bg-gradient-to-b from-purple-500/20 via-cyan-500/20 to-transparent"></div>
-            {experiences.map((exp, idx) => (
-              <div key={idx} className={`relative mb-12 last:mb-0 transition-all duration-1000 ${isVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-10"}`} onMouseEnter={() => setActiveIndex(idx)}>
-                <div className={`absolute left-4 -translate-x-1/2 w-4 h-4 rounded-full border-2 border-background z-10 transition-all duration-300 ${activeIndex === idx ? "bg-gradient-to-r from-purple-500 to-cyan-500" : "bg-white/20"}`}>
-                  <div className={`absolute inset-0 rounded-full bg-gradient-to-r from-purple-500 to-cyan-500 animate-ping ${activeIndex === idx ? "opacity-20" : "opacity-10"}`}></div>
-                </div>
-                <div className={`ml-8 p-6 rounded-2xl border backdrop-blur-sm transition-all duration-300 ${activeIndex === idx ? "border-cyan-500/50 bg-gradient-to-b from-purple-500/10 to-cyan-500/10 shadow-xl shadow-cyan-500/10" : "border-white/10 bg-white/5 hover:border-purple-500/30"}`}>
-                  <div className="flex items-start gap-4 mb-6">
-                    <div className={`p-3 rounded-xl transition-all duration-300 ${activeIndex === idx ? "bg-gradient-to-r from-purple-500/20 to-cyan-500/20" : "bg-white/5"}`}>
-                      <div className={activeIndex === idx ? "text-cyan-400" : "text-purple-400"}>{getRoleIcon(exp.role)}</div>
+        <div className="lg:hidden">
+          {/* Vertical timeline line */}
+          <div className="relative">
+            <div className="absolute left-5 top-0 bottom-0 w-0.5 bg-gradient-to-b from-purple-500/40 via-cyan-500/30 to-transparent" />
+
+            <div className="space-y-6">
+              {experiences.map((exp, idx) => (
+                <div
+                  key={idx}
+                  className={`relative pl-14 transition-all duration-700 ${
+                    isVisible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-8"
+                  }`}
+                  style={{ transitionDelay: `${idx * 100}ms` }}
+                  onClick={() => setActiveIndex(activeIndex === idx ? -1 : idx)}
+                >
+                  {/* Timeline dot */}
+                  <div className="absolute left-5 top-6 -translate-x-1/2 z-10">
+                    <div
+                      className={`w-5 h-5 rounded-full border-2 flex items-center justify-center transition-all duration-300 ${
+                        idx === 0
+                          ? "border-yellow-400 bg-yellow-500/20"
+                          : activeIndex === idx
+                          ? "border-cyan-400 bg-cyan-500/20"
+                          : "border-purple-500/50 bg-purple-500/10"
+                      }`}
+                    >
+                      <div
+                        className={`w-2 h-2 rounded-full transition-all duration-300 ${
+                          idx === 0
+                            ? "bg-yellow-400"
+                            : activeIndex === idx
+                            ? "bg-cyan-400"
+                            : "bg-purple-400/60"
+                        }`}
+                      />
                     </div>
-                    <div className="flex-1">
-                      <h3 className="text-xl font-bold text-white mb-2">{exp.role}</h3>
-                      <div className="space-y-2">
-                        <div className="flex items-center gap-2"><Briefcase size={14} className="text-cyan-300" /><span className="text-cyan-300 font-medium">{exp.company}</span></div>
-                        <div className="flex items-center gap-2"><MapPin size={14} className="text-muted-foreground" /><span className="text-muted-foreground">{exp.location}</span></div>
-                        <div className="flex items-center gap-2"><Calendar size={14} className="text-muted-foreground" /><span className="text-muted-foreground">{getDuration(exp.date)}</span></div>
+                    {idx === 0 && (
+                      <div className="absolute inset-0 rounded-full bg-yellow-500/20 animate-ping" />
+                    )}
+                  </div>
+
+                  {/* Card */}
+                  <div
+                    className={`relative rounded-2xl border backdrop-blur-sm transition-all duration-300 overflow-hidden ${
+                      activeIndex === idx
+                        ? "border-cyan-500/50 bg-gradient-to-b from-purple-500/10 via-background/60 to-cyan-500/10 shadow-xl shadow-cyan-500/10"
+                        : "border-white/10 bg-white/5"
+                    }`}
+                  >
+                    {/* Corner accents */}
+                    <div
+                      className={`absolute top-3 right-3 w-5 h-5 border-t-2 border-r-2 rounded-tr-md transition-colors duration-300 ${
+                        activeIndex === idx ? "border-cyan-500" : "border-purple-500/30"
+                      }`}
+                    />
+                    <div
+                      className={`absolute bottom-3 left-3 w-5 h-5 border-b-2 border-l-2 rounded-bl-md transition-colors duration-300 ${
+                        activeIndex === idx ? "border-purple-500" : "border-cyan-500/30"
+                      }`}
+                    />
+
+                    <div className="p-5">
+                      {/* Header: icon + role + current badge */}
+                      <div className="flex items-start gap-3 mb-4">
+                        <div
+                          className={`flex-shrink-0 p-2.5 rounded-xl transition-all duration-300 ${
+                            activeIndex === idx
+                              ? "bg-gradient-to-r from-purple-500/20 to-cyan-500/20"
+                              : "bg-white/5"
+                          }`}
+                        >
+                          <div className={activeIndex === idx ? "text-cyan-400" : "text-purple-400"}>
+                            {getRoleIcon(exp.role)}
+                          </div>
+                        </div>
+                        <div className="flex-1 min-w-0">
+                          <div className="flex items-start justify-between gap-2 flex-wrap">
+                            <h3 className="text-base font-bold text-white leading-tight">{exp.role}</h3>
+                            {idx === 0 && (
+                              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-gradient-to-r from-yellow-500/20 to-orange-500/20 border border-yellow-500/30 text-yellow-300 text-xs font-medium flex-shrink-0">
+                                <Zap size={10} />
+                                Current
+                              </span>
+                            )}
+                          </div>
+                        </div>
+                      </div>
+
+                      {/* Company / Location / Date — stacked */}
+                      <div className="space-y-1.5 mb-4 pl-0.5">
+                        <div className="flex items-center gap-2">
+                          <Briefcase size={13} className="text-cyan-400 flex-shrink-0" />
+                          <span className="text-sm font-semibold text-cyan-300 truncate">{exp.company}</span>
+                        </div>
+                        <div className="flex items-center gap-2">
+                          <MapPin size={13} className="text-purple-400 flex-shrink-0" />
+                          <span className="text-sm text-muted-foreground">{exp.location}</span>
+                        </div>
+                        <div className="flex items-center gap-2">
+                          <Calendar size={13} className="text-purple-400 flex-shrink-0" />
+                          <span className="text-sm text-muted-foreground">{getDuration(exp.date)}</span>
+                        </div>
+                      </div>
+
+                      {/* Description */}
+                      <p className="text-sm text-muted-foreground leading-relaxed whitespace-pre-line mb-4">
+                        {exp.description}
+                      </p>
+
+                      {/* Tech pills */}
+                      <div className="flex flex-wrap gap-1.5">
+                        {exp.technologies.map((tech, techIdx) => (
+                          <span
+                            key={techIdx}
+                            className={`px-2.5 py-1 text-xs font-medium rounded-lg border transition-all duration-300 ${
+                              activeIndex === idx
+                                ? "bg-gradient-to-r from-purple-500/20 to-cyan-500/20 text-cyan-300 border-cyan-500/30"
+                                : "bg-white/5 text-muted-foreground border-white/10"
+                            }`}
+                          >
+                            {tech}
+                          </span>
+                        ))}
                       </div>
                     </div>
                   </div>
-                  <p className="text-muted-foreground mb-6 leading-relaxed whitespace-pre-line">{exp.description}</p>
-                  <div className="flex flex-wrap gap-2">
-                    {exp.technologies.map((tech, techIdx) => (
-                      <span key={techIdx} className={`px-3 py-1.5 text-xs font-medium rounded-lg backdrop-blur-sm border ${activeIndex === idx ? "bg-gradient-to-r from-purple-500/20 to-cyan-500/20 text-cyan-300 border-cyan-500/30" : "bg-white/5 text-muted-foreground border-white/10"}`}>{tech}</span>
-                    ))}
-                  </div>
                 </div>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
         </div>
 
